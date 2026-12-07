@@ -1,6 +1,6 @@
 # Keyword Transposition Cipher C++
 
-This is a basic keyword transposition cipher written in C++
+This is a basic keyword transposition cipher written in C++.
 
 ## Prerequisites
 
@@ -13,10 +13,20 @@ This is a basic keyword transposition cipher written in C++
 bash build.sh
 ```
 
+Or with `just`:
+
+```bash
+just setup && just build
+```
+
 ## Run
 
 ```bash
 ./build/ktccpp
 ```
 
-You be asked for a secret key, then a message, and then you will presented with the option to encrypt or decrypt.
+You will be asked for a secret key, then a message, and then presented with the option to encrypt or decrypt.
+
+## License
+
+Licensed under the [GNU General Public License v3.0](LICENSE).
